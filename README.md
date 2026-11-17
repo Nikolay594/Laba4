@@ -17,6 +17,7 @@
 7. Завершить программу.
 
 # Блок-схема
+<img width="825" height="798" alt="scheme" src="https://github.com/user-attachments/assets/8f718194-ba25-4f7b-b393-99b25a08eb35" />
 
 
 
